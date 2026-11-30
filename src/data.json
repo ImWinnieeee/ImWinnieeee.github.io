@@ -2,34 +2,34 @@
   "profile": {
     "name": "Winnie's Food Map",
     "level": "Local Guide · Level 8",
-    "points": 16991,
+    "points": 21292,
     "profileUrl": "https://maps.app.goo.gl/e9HggWQj89SQqdSd8"
   },
   "stats": {
-    "totalReviews": 447,
+    "totalReviews": 448,
     "ratingsOnly": 21,
-    "totalPhotoViews": 12552560,
-    "totalReviewViews": 3530572,
-    "reviewViewsBaseline": 3537440,
-    "photoCount": 2114,
-    "points": 16991,
+    "totalPhotoViews": 12591814,
+    "totalReviewViews": 3537440,
+    "reviewViewsBaseline": 3548186,
+    "photoCount": 2124,
+    "points": 21292,
     "level": 8,
     "dateFrom": "2018-06",
-    "dateTo": "2026-05",
+    "dateTo": "2026-06",
     "isMockData": false,
-    "updatedAt": "2026-11-29T14:52:20.677Z"
+    "updatedAt": "2026-11-30T15:35:51.298Z"
   },
   "topPhotos": [
     {
       "id": "ph0",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMkmdpis547OKfMaKzGDQuk6EWwP2zi4wpDq2u5sgpIGLJjFo5nVc-GOLP9qPk6cNAEHxe3f-reqm1Ge6cXnYFhoTlC2ZZm2DEHAXW3zXy_UZwR4U3aLhm4xY2m5NfqdMAInqKfRQ=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMkmdpis547OKfMaKzGDQuk6EWwP2zi4wpDq2u5sgpIGLJjFo5nVc-GOLP9qPk6cNAEHxe3f-reqm1Ge6cXnYFhoTlC2ZZm2DEHAXW3zXy_UZwR4U3aLhm4xY2m5NfqdMAInqKfRQ=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNirb4tqmOWdMG1ihrb3lghk-2_fPYX6utXjiSRK0fmFs8ptdsFf73YwFTPTfqv8ajXExcQb6h3V-PaPikj7XZvF0mE64AOjZWwHDB4Nne3qFW2wDZ38agxOJBS9MmFjUkHId9Kbw=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNirb4tqmOWdMG1ihrb3lghk-2_fPYX6utXjiSRK0fmFs8ptdsFf73YwFTPTfqv8ajXExcQb6h3V-PaPikj7XZvF0mE64AOjZWwHDB4Nne3qFW2wDZ38agxOJBS9MmFjUkHId9Kbw=w1600",
       "views": 234735
     },
     {
       "id": "ph1",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPl97eZEuh801I9DkpCmdh4KyhSzvPWsVBhtOuzm5tfIxxC7p7rVgw3yf1cltDjmfJGpCsrXg6OFctGmnEw8hxOY_0-bh3SUFfLnPdl4QHmYYdxef-mXqA7Veouge8Cq-P_MJQH=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPl97eZEuh801I9DkpCmdh4KyhSzvPWsVBhtOuzm5tfIxxC7p7rVgw3yf1cltDjmfJGpCsrXg6OFctGmnEw8hxOY_0-bh3SUFfLnPdl4QHmYYdxef-mXqA7Veouge8Cq-P_MJQH=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-COUvVALqjxpXyr1hx0iH_fmsCo0uUK0tPpl16s6pXzJlLg31NLO_PLO8Zf8oa_a-ISoEEOHP1sYgArpv0zeu9MF1hPNT5Hqf_XUKE-Px4xjgwMLYRKu_azXefnq_5-ol1rpmop0=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-COUvVALqjxpXyr1hx0iH_fmsCo0uUK0tPpl16s6pXzJlLg31NLO_PLO8Zf8oa_a-ISoEEOHP1sYgArpv0zeu9MF1hPNT5Hqf_XUKE-Px4xjgwMLYRKu_azXefnq_5-ol1rpmop0=w1600",
       "views": 213942
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "id": "ph3",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNtuEA6AF3YtsGOXUGVWpWq0bjmDWKZ33SLZay-tmbRsIMGp7cJReHpUDams4OXnz-VE8iIAWHnhsPu1h4l-QGbWTIAoXWaQy2RpozOF4myNieFlkHFP7fubGgsX1OzoG7M0pHp=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNtuEA6AF3YtsGOXUGVWpWq0bjmDWKZ33SLZay-tmbRsIMGp7cJReHpUDams4OXnz-VE8iIAWHnhsPu1h4l-QGbWTIAoXWaQy2RpozOF4myNieFlkHFP7fubGgsX1OzoG7M0pHp=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CP4Y5XPGDbR_nN_e9SyhdEW4LlDuvkLByYnhslLEXlEPPkQAPPAdcN2uxGrF3TP4ugEV5PeKfyvabUYtwdnEf-y0hadDYlv34U_ynmoj-SLsb2mJbOi_ffzB7_hwrwvAVIfxs4A=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CP4Y5XPGDbR_nN_e9SyhdEW4LlDuvkLByYnhslLEXlEPPkQAPPAdcN2uxGrF3TP4ugEV5PeKfyvabUYtwdnEf-y0hadDYlv34U_ynmoj-SLsb2mJbOi_ffzB7_hwrwvAVIfxs4A=w1600",
       "views": 188902
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "id": "ph6",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CN5q9UEYr-pH94cPlT_6jH-SMDwl8CFOAwZ59BECXpu63CSVQb9fKtKH_sCtZrPLwDPtimz2PeuBX1vKqcDioJLUJcOp5XzRjS_clPgJ47ZCZI6exHUmjPhqBH0KTH2fYYWLpqB=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CN5q9UEYr-pH94cPlT_6jH-SMDwl8CFOAwZ59BECXpu63CSVQb9fKtKH_sCtZrPLwDPtimz2PeuBX1vKqcDioJLUJcOp5XzRjS_clPgJ47ZCZI6exHUmjPhqBH0KTH2fYYWLpqB=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMYs2qW8_42IbQHUAT9NoZ9mEHN7mLDKVcs0v31029lfyXm5CCQXOzGKYvSONTMe91fgn6fxNCynnxkfO0vNmvgBDpQdxvt4M156x0SJiG3VrDxjbjjuZgHy0sxmkNZjgbq2IlS=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMYs2qW8_42IbQHUAT9NoZ9mEHN7mLDKVcs0v31029lfyXm5CCQXOzGKYvSONTMe91fgn6fxNCynnxkfO0vNmvgBDpQdxvt4M156x0SJiG3VrDxjbjjuZgHy0sxmkNZjgbq2IlS=w1600",
       "views": 115681
     },
     {
@@ -70,8 +70,8 @@
     },
     {
       "id": "ph8",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CP8pj8_0WRMWh0eB18O1glc-QJ9b9c-5kTJbXGbo_hnq13kcIZp3pPZ1RqRAHDQuRu_veT2z1xYyRxOFMKkUD1VC_MAYUboub-q2AtWDL3Tip5sgUULin5zMrsIg2tGnwuWmY76pg=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CP8pj8_0WRMWh0eB18O1glc-QJ9b9c-5kTJbXGbo_hnq13kcIZp3pPZ1RqRAHDQuRu_veT2z1xYyRxOFMKkUD1VC_MAYUboub-q2AtWDL3Tip5sgUULin5zMrsIg2tGnwuWmY76pg=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNOwMRfeVEDac1Em0xZU0mUVxtxHFJaY1e_p8CRBQQx-_G5-05U7Bnyp7Gu11aTgczKvzZX12P8VG80m4U5HXIfujXvzprYZpLOCMICeOVKJsgI48hQWsbVjtqqNhKfScoZPkDKDQ=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNOwMRfeVEDac1Em0xZU0mUVxtxHFJaY1e_p8CRBQQx-_G5-05U7Bnyp7Gu11aTgczKvzZX12P8VG80m4U5HXIfujXvzprYZpLOCMICeOVKJsgI48hQWsbVjtqqNhKfScoZPkDKDQ=w1600",
       "views": 102199
     },
     {
@@ -88,45 +88,45 @@
     },
     {
       "id": "ph11",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPDBTbfC2i30aGripQgt-YNdRdRAH_ft8vq2C9HlldSq5Azfm-GMmImGS89LXfUNwfdtEN2dC4jbP6AaecOYo9r-yCbL_9BRUg220dFZMfxLbnxtGm2re-TYaLPA3wsuucd1vtXBRPfr5-A=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPDBTbfC2i30aGripQgt-YNdRdRAH_ft8vq2C9HlldSq5Azfm-GMmImGS89LXfUNwfdtEN2dC4jbP6AaecOYo9r-yCbL_9BRUg220dFZMfxLbnxtGm2re-TYaLPA3wsuucd1vtXBRPfr5-A=w1600",
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMJxaf0E3RmhFLng-qyhvStwORB7-uM94l2dEdiVFkVCXDAiRpU2HYLUbwWjPtHdbjw7ARGAIGgcn-r_Hf988aMkV_URDlBLUPAOa_WcVBXSfW4QmzBaM5SMCzLU3xWYlmhc3PGtNwwM9F0=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMJxaf0E3RmhFLng-qyhvStwORB7-uM94l2dEdiVFkVCXDAiRpU2HYLUbwWjPtHdbjw7ARGAIGgcn-r_Hf988aMkV_URDlBLUPAOa_WcVBXSfW4QmzBaM5SMCzLU3xWYlmhc3PGtNwwM9F0=w1600",
       "views": 84459
     },
     {
       "id": "ph12",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPYmwYsSJvanKLO6o7xCkIVKFoL21-YXpmhXiizSbsU1dzOoqZ597qNCYCE6jIL5BrNfRiiMP7_BiYE30AfgsToeT8owhAluTzDPLOhfN8rEOWHzYX8blaO34RJWEdEJ55cmyo=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPYmwYsSJvanKLO6o7xCkIVKFoL21-YXpmhXiizSbsU1dzOoqZ597qNCYCE6jIL5BrNfRiiMP7_BiYE30AfgsToeT8owhAluTzDPLOhfN8rEOWHzYX8blaO34RJWEdEJ55cmyo=w1600",
-      "views": 63849
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNKI9Vxa24EKT3LHjLdbXgtg2KWMfbASo1D1q9fsiV5JTHzH1nl1vFWbCHSLDi5bV82-NJyQvQZuch1FrXfYzXZFV-JZSgfxdRxwyww8b1-EA3c76uWvyRtqSmv4zMRAUKpKAGb0cMj3BFe=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNKI9Vxa24EKT3LHjLdbXgtg2KWMfbASo1D1q9fsiV5JTHzH1nl1vFWbCHSLDi5bV82-NJyQvQZuch1FrXfYzXZFV-JZSgfxdRxwyww8b1-EA3c76uWvyRtqSmv4zMRAUKpKAGb0cMj3BFe=w1600",
+      "views": 75788
     },
     {
       "id": "ph13",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-COku_6ihwReqhcjk9bD2mZz_XwFHi5Y_xqj35I-0-CzopSpYVpRlaFl9UcdnX1oeAJksj3SVoDTVWs6S8xq3DtemiFsO1M1rXp85x0pRGuz7x1OKcqOaG4cgxuYbbuop68oa2rkqfm6btnQ=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-COku_6ihwReqhcjk9bD2mZz_XwFHi5Y_xqj35I-0-CzopSpYVpRlaFl9UcdnX1oeAJksj3SVoDTVWs6S8xq3DtemiFsO1M1rXp85x0pRGuz7x1OKcqOaG4cgxuYbbuop68oa2rkqfm6btnQ=w1600",
-      "views": 63299
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPQCHsRXXuIv496rlPeR1ZF3pyiZEUOjVHQCsqR--0nK2J9H6XfcI70Crq1Cf2h2EwbM3dyG9f7_S6qkaw0xiCqlGuOBjM4jx1To-uVhJQWUkNJAhjmPWZgyb0isPk2O8_l9dQ=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPQCHsRXXuIv496rlPeR1ZF3pyiZEUOjVHQCsqR--0nK2J9H6XfcI70Crq1Cf2h2EwbM3dyG9f7_S6qkaw0xiCqlGuOBjM4jx1To-uVhJQWUkNJAhjmPWZgyb0isPk2O8_l9dQ=w1600",
+      "views": 63849
     },
     {
       "id": "ph14",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNkc9ko2p6DEEzwKD5ZOve6-oFztCPwmhO41Ia6kWp0t1pEeU2WSMA-aICLJ5fqaFmdsoLPjmOLFMhUJFXmpoC9QTupt1KkbNh6f0IR0g8iB6S7zS2EVxEzB9vK1ToVKrWXTtJNaQ=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CNkc9ko2p6DEEzwKD5ZOve6-oFztCPwmhO41Ia6kWp0t1pEeU2WSMA-aICLJ5fqaFmdsoLPjmOLFMhUJFXmpoC9QTupt1KkbNh6f0IR0g8iB6S7zS2EVxEzB9vK1ToVKrWXTtJNaQ=w1600",
-      "views": 62588
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-COl5tZF6sW-sgQuwOlmx-dL3RcD_VyO8Gi-Kk_isn5eRmyiG3LBBgm8ksRRRXg_Z8uUpb9RIlKbBnOtpaXd8FewqWbOy6Jn_XyFrz5GGH6pa6Dw__0oj9Wn4rcaaEABWBXqKQ2bBTSqwRQn=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-COl5tZF6sW-sgQuwOlmx-dL3RcD_VyO8Gi-Kk_isn5eRmyiG3LBBgm8ksRRRXg_Z8uUpb9RIlKbBnOtpaXd8FewqWbOy6Jn_XyFrz5GGH6pa6Dw__0oj9Wn4rcaaEABWBXqKQ2bBTSqwRQn=w1600",
+      "views": 63299
     },
     {
       "id": "ph15",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CO0cIcgi0cz4bbsRiMGcVubHJi_c-CfTPSYvKNh_1PkvPawpKvkMjvZePLX9B3Sj3zd7g2G-SIPE672vV4abAoxbAeMgR2KeXYfBoGRMqAtYa6HRlU8JN5vCDOaGGRjahOnekId=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CO0cIcgi0cz4bbsRiMGcVubHJi_c-CfTPSYvKNh_1PkvPawpKvkMjvZePLX9B3Sj3zd7g2G-SIPE672vV4abAoxbAeMgR2KeXYfBoGRMqAtYa6HRlU8JN5vCDOaGGRjahOnekId=w1600",
-      "views": 55356
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPXJT4C4EsDQd1Rc4C1HZg9H49552ABZC59jfF1ZRTeQIElWnPfByyRgaeidhCAmcS63Hw7ZhlfLkC8mazABPQdQcZSZxYmofonFAEwdxCQX0P1Y6G3iPqU8SVStS95W0LT1Y5oUA=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CPXJT4C4EsDQd1Rc4C1HZg9H49552ABZC59jfF1ZRTeQIElWnPfByyRgaeidhCAmcS63Hw7ZhlfLkC8mazABPQdQcZSZxYmofonFAEwdxCQX0P1Y6G3iPqU8SVStS95W0LT1Y5oUA=w1600",
+      "views": 62588
     },
     {
       "id": "ph16",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CN_SWYgj9M7Akk3fV-QGvZfyAONyloCJMZ3eS2KJZ6OfUecx299uJT83ztOWRQO-WCspFvGG-x1_-RN4n6jGxqM36vIeVMqVOz48R3hlD4133vZovprHuDVHdSDcQ-WJrp-3IOU=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CN_SWYgj9M7Akk3fV-QGvZfyAONyloCJMZ3eS2KJZ6OfUecx299uJT83ztOWRQO-WCspFvGG-x1_-RN4n6jGxqM36vIeVMqVOz48R3hlD4133vZovprHuDVHdSDcQ-WJrp-3IOU=w1600",
-      "views": 55146
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CM2csokLPGni22luzRZTFHvsQnFXDNDJ_q94WgJCcF0SDJeMRRISsZu6fh2pxJyeKzLkQ6wVfqQX_msJGPXtX1r4kzYtHFTCHzHIeJm5ucs_3iukI4GKt7rqCbhWDUqoHVt8C6_=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CM2csokLPGni22luzRZTFHvsQnFXDNDJ_q94WgJCcF0SDJeMRRISsZu6fh2pxJyeKzLkQ6wVfqQX_msJGPXtX1r4kzYtHFTCHzHIeJm5ucs_3iukI4GKt7rqCbhWDUqoHVt8C6_=w1600",
+      "views": 55356
     },
     {
       "id": "ph17",
-      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMqiq4Zvx3UgoTAbsj6UlWRzSaHQ6AHegEfhUnV1tthVJUJyJKMA4zy84kRSl-jqVLp7RDpWunYFP-UqVPTf1L0rKLNHEi0ghoQTZ5bL6K_2quoLZUyXTC7AFTws1nZrgOM9Nmz=w600",
-      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMqiq4Zvx3UgoTAbsj6UlWRzSaHQ6AHegEfhUnV1tthVJUJyJKMA4zy84kRSl-jqVLp7RDpWunYFP-UqVPTf1L0rKLNHEi0ghoQTZ5bL6K_2quoLZUyXTC7AFTws1nZrgOM9Nmz=w1600",
-      "views": 53303
+      "url": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMU90L0mZMfOLncZYv_Z5804gMdDzyCiqK8YO8IEitUtwXSwQFtdguxdD4rjXyOb8iugpgqjJgKuVLzqOGtG9Shw2MPijvQ8MPlwx7GCZKZoXD4WhOAjBAnPGxzxVm1V1NaOmfv=w600",
+      "link": "https://lh3.googleusercontent.com/gps-cs/AAjk-CMU90L0mZMfOLncZYv_Z5804gMdDzyCiqK8YO8IEitUtwXSwQFtdguxdD4rjXyOb8iugpgqjJgKuVLzqOGtG9Shw2MPijvQ8MPlwx7GCZKZoXD4WhOAjBAnPGxzxVm1V1NaOmfv=w1600",
+      "views": 55146
     }
   ],
   "topVideos": [
@@ -466,7 +466,7 @@
       "category": "Italian",
       "country": "Italy",
       "region": "Venice",
-      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsux1qLujk3GldjxJ_k6j8I8mI9PryI2elLBuR0phNL6RpgkaK5Pg1TNx12pwnvQ-Vcq5qVnvC9Buy5FjMzT14LoyNw6j2sozv8FjXoDKCdoGD_aaOj_9i6hnv-Vnz8k9Z6I_ke4T-LJWk=w600",
+      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLeu4y0RsMojOXzpn1Tv6X6TPDiuenTlgmAml0GNwB5sCSedLQS0_7dBOBpGQecIQ3czqSvo86xalkKl8YHcA58GMAjgb_xQZSkgaV3_VSGjtLNqzANkNPUAXw_RT6FXtgDVeKe5PvLlGGNj=w600",
       "url": "https://maps.app.goo.gl/oGqS73cBMjN69XVXA",
       "en": "Excellent and worth it — NT$2,000 for two, better than the other Venice restaurants I tried. We had the squid ink risotto and the zucchini-and-shrimp tagliatelle, both superb.",
       "zh": "我是台灣遊客🇹🇼2026.2月份到訪 非常好吃，值得一吃，兩個人吃2000台幣，但比我吃的其他威尼斯餐廳都還好吃 點了一個墨魚燉飯，一個櫛瓜鮮蝦細扁麵，兩個都很棒… ",
@@ -477,7 +477,7 @@
       "category": "Other",
       "country": "Italy",
       "region": "Florence",
-      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLftjqakzRu5NMbUouhDURw935MZHZZhRBSSFEFH_G_ve5hQflffeiH98rju-m9coJq9CZhxYnHHnl087p6KsPimIX8DCkkW9Gvkfw4usz-PlCNkf4sRu69cO-HtKohyhstlpAbe=w600",
+      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6Yjie7Ybqn3GZubXInRl0lOslz2bn58CoBnuHvOFL0laKv4HAFCnm3ewlrE9Sc_3R88oDReomB5BC7ThH4RyF74Qe_RbInhCgMIoDpcLO2bTGwGwMqZA3lh-q4ji6FHUTj1_-=w600",
       "url": "https://maps.app.goo.gl/cxW5HhWgef6woVno7?g_st=il",
       "en": "A leather shop run by a lovely husband-and-wife — everything handmade by their family, and it is all so charming! Backpacks and shoulder bags of every size, wallets, cardholders, book covers, charms, keyrings, belts, even golf bags. Go browse!",
       "zh": "我是台灣遊客🇹🇼2026.2月份到訪 一對夫妻開在很附近的皮件店，商品都是他們家族手作的，超級可愛！！！！！來逛！ 🛍️不管是大小後背側背包包、錢包、名片夾、書套、小吊飾、鑰匙盤、皮帶、高爾夫球袋 通通都有 ",
@@ -488,7 +488,7 @@
       "category": "Brunch",
       "country": "Taiwan",
       "region": "Taipei",
-      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuFt2msapg8WGCopuTp8ydtrmmYRo2NV_LMBFPsfH3XSBOVJ460JyOXOnE4cRTStg88-gGs7qRhkts2qIm9H60VsY4mR3ih01-4JNANhTOX521SGWTBzOKaGZmXaB-LLdgQCEs5g=w600",
+      "img": "https://lh3.googleusercontent.com/grass-cs/AABkmLchTZ4um8WuNxm2BJ5KJXILw6iDR_IrJtMNsiz33tDhl9zAEh_Br7Xq3Zz-PxWq3C7nkMKliRpyIex41WTpocP22UgVoeFROypG7zjZQvctZY1RydlsP-qh8zIWo2fa1E35R_wpFA=w600",
       "url": "https://maps.app.goo.gl/tgHGZgxPPJbAJVyP8",
       "en": "The quintessential Taipei brunch spot — big windows, roomy comfy seats, and a generous plate of bacon, sausage, egg and toast. Reserve at least a day ahead for the brunch slot.",
       "zh": "想到台北早午餐最typical會想到的店 大落地窗、寬敞舒服的座位、大餐盤裡面有培根、香腸、蛋、吐司，食物味道不錯又可以坐著聊天，一個人發呆也很開心，非常適合週末早上的一間店！儘量提前至少一天訂位才吃得到早午餐時段 0:04 ",
@@ -518,6 +518,22 @@
     }
   ],
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCNmMyTk9UbmxMWkRFNGVqUllka3N3VWtSS1lsRRAB",
+      "place": "天仁喫茶趣 中山店",
+      "category": "Drinks",
+      "country": "Taiwan",
+      "region": "Taipei",
+      "rating": 5,
+      "date": "2026-06-03",
+      "blurb": "2026.11月週末晚上17:40左右到訪，",
+      "photoCount": 0,
+      "lat": 25.09511,
+      "lng": 121.52837,
+      "googleRating": 4.2,
+      "googleReviews": 3084,
+      "url": "https://maps.app.goo.gl/dAbBisSsWFnMEZn1A"
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5b09WOUxWWFZZWWs1R1NGWXpSRW8wTjB0dFFYYxAB",
       "place": "韓國大叔餐廳",
@@ -589,7 +605,7 @@
       "country": "Taiwan",
       "region": "Taipei",
       "rating": 5,
-      "date": "2026-05-20",
+      "date": "2026-05-13",
       "blurb": "2026.10月週末下午約15:30到訪 茶",
       "photoCount": 0,
       "lat": 25.05371,
@@ -605,7 +621,7 @@
       "country": "Taiwan",
       "region": "Taipei",
       "rating": 5,
-      "date": "2026-05-20",
+      "date": "2026-05-13",
       "blurb": "2026.10月平日晚上約晚上7:30到訪 ",
       "photoCount": 0,
       "lat": 25.02458,
@@ -637,7 +653,7 @@
       "country": "Taiwan",
       "region": "Taipei",
       "rating": 5,
-      "date": "2026-05-13",
+      "date": "2026-05-06",
       "blurb": "2026.6月底週末 傍晚約16:30到訪，",
       "photoCount": 0,
       "lat": 25.03643,
@@ -653,7 +669,7 @@
       "country": "Taiwan",
       "region": "Taipei",
       "rating": 5,
-      "date": "2026-05-13",
+      "date": "2026-05-06",
       "blurb": "2026.10月平日晚上約7:30到訪，可以",
       "photoCount": 0,
       "lat": 25.0359,
@@ -1613,7 +1629,7 @@
       "country": "Japan",
       "region": "Kyoto",
       "rating": 5,
-      "date": "2026-01-04",
+      "date": "2025-12-05",
       "blurb": "短評：人很多但消化很快，比台北好吃一點、口味",
       "photoCount": 1,
       "lat": 35.00578,
@@ -4647,7 +4663,7 @@
     },
     {
       "id": "ChZDSUhNMG9nS0VJQ0FnSUR6bVlEVGFREAE",
-      "place": "GUMGUM Beer & Wings",
+      "place": "GUMGUM",
       "category": "Taiwanese & Chinese",
       "country": "Taiwan",
       "region": "Taipei",
